@@ -1,0 +1,16 @@
+Copyright (c) 2026 Scale It Up Media Ltd, trading as Namova. All rights reserved.
+
+This repository contains documentation for the Namova remote MCP server. It is
+not open source software.
+
+You may read this documentation, and you may use the configuration snippets in
+it only to connect your own apps to the Namova service at https://namova.ai.
+
+You may not copy, redistribute or republish this documentation or any part of
+it, and you may not use it to build, train, or operate a service that competes
+with Namova.
+
+Namova and the Namova logo are trademarks of Scale It Up Media Ltd. No license
+to use them is granted.
+
+This documentation is provided as is, without warranty of any kind.
