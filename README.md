@@ -1,5 +1,9 @@
 # Namova MCP connector
 
+Ask Claude or ChatGPT who AI recommends instead of your business, and what to fix.
+
+<!-- Demo GIF goes here: see docs/demo-gif-TODO.md -->
+
 Connect your [Namova](https://namova.ai) account to Claude, ChatGPT or any app that supports remote MCP servers, and ask about your AI search visibility in plain words.
 
 Namova asks AI apps like ChatGPT, Claude, Perplexity, Gemini and Grok, through their APIs, the kind of questions your customers might ask. It shows how often your business is mentioned (as a range), who gets named instead, the websites the AI used, and what to fix.
@@ -65,6 +69,13 @@ Any client that supports remote MCP servers with OAuth can use the same URL. In 
 - Nobody controls what an AI app says, so Namova does not promise results.
 - To disconnect, remove the connector in the app you added it to, or end the connection from your Namova account settings.
 
+## Security
+
+- Read only: no tool changes anything in your account.
+- Sign-in uses OAuth 2.1 with PKCE, and every tool call needs a valid token.
+- You only see your own workspace's results.
+- To report a security issue, see [SECURITY.md](SECURITY.md) and [namova.ai/security](https://namova.ai/security).
+
 ## Links
 
 - Website: [namova.ai](https://namova.ai)
@@ -72,5 +83,7 @@ Any client that supports remote MCP servers with OAuth can use the same URL. In 
 - Privacy policy: [namova.ai/privacy](https://namova.ai/privacy)
 - Terms: [namova.ai/terms](https://namova.ai/terms)
 - Support: [support@namova.ai](mailto:support@namova.ai)
+
+This repository is licensed under a proprietary license, see [LICENSE](LICENSE). Release notes are in [CHANGELOG.md](CHANGELOG.md).
 
 Namova is a trading name of Scale It Up Media Ltd, registered in England and Wales, company number 15538327.
