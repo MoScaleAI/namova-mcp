@@ -21,7 +21,7 @@ This repository holds documentation only. The Namova service itself is not open 
 
 ## What you need
 
-A Namova account on a paid app plan or a done-for-you plan. Sign up at [app.namova.ai](https://app.namova.ai/signin).
+A Namova account on the Pro plan or above, or a done-for-you plan. Sign up at [app.namova.ai](https://app.namova.ai/signin).
 
 ## Add it to Claude
 
