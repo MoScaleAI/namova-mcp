@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.MoScaleAI/namova",
+  "name": "ai.namova/namova",
   "title": "Namova",
-  "description": "See how often AI apps mention your business, who they name instead, and what to fix. Read only.",
+  "description": "Read-only AI visibility reports for your business: mentions, rivals named, fixes. Pro plans.",
   "repository": {
     "url": "https://github.com/MoScaleAI/namova-mcp",
     "source": "github"
   },
   "websiteUrl": "https://namova.ai",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
